@@ -6,13 +6,6 @@
   "graduationThreshold": 14,
   "history": [
     {
-      "date": "2026-11-15",
-      "high": 38,
-      "medium": 270,
-      "low": 3708,
-      "autoFixes": 0
-    },
-    {
       "date": "2026-11-16",
       "high": 38,
       "medium": 270,
@@ -203,6 +196,13 @@
     },
     {
       "date": "2026-12-15",
+      "high": 38,
+      "medium": 270,
+      "low": 3708,
+      "autoFixes": 0
+    },
+    {
+      "date": "2026-12-16",
       "high": 38,
       "medium": 270,
       "low": 3708,
